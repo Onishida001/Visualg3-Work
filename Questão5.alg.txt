@@ -1,0 +1,29 @@
+algoritmo "Questao5"
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Naylson Carvalho 
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Samuel Magno
+// Data atual  : 19/08/2025
+
+var
+   senhaDigitada: caractere
+   tentativas: inteiro
+inicio
+   tentativas <- 0
+
+   repita
+      escreva("Digite a senha: ")
+      leia(senhaDigitada)
+
+      se senhaDigitada <> "deus123" entao
+         tentativas <- tentativas + 1
+         escreval("Senha incorreta! Tentativas restantes: ", 5 - tentativas)
+      fimse
+   ate (senhaDigitada = "deus123") ou (tentativas >= 5)
+
+   se senhaDigitada = "deus123" entao
+      escreval("Seja bem-vindo!")
+   senao
+      escreval("Sua senha foi bloqueada! Número de tentativas excedidas.")
+   fimse
+fimalgoritmo

@@ -1,0 +1,27 @@
+algoritmo "Questao6"
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Naylson Carvalho 
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Samuel Magno
+// Data atual  : 19/08/2025
+var
+   numero, soma: inteiro
+   continuar: caractere
+inicio
+   soma <- 0
+
+   repita
+      escreva("Digite um número inteiro: ")
+      leia(numero)
+      soma <- soma + numero
+
+      escreva("Deseja continuar [S/N]? ")
+      leia(continuar)
+
+      // Converte para minúscula para aceitar 'N' ou 'n'
+      continuar <- Minusculo(continuar)
+
+   ate continuar = "n"
+
+   escreval("A soma de todos os números lidos é: ", soma)
+fimalgoritmo
